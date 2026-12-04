@@ -1,0 +1,5 @@
+time_hours,T_L1_bottom,T_L2,T_L3,T_L4,T_L5,T_L6_top,RH_L1_bottom,RH_L2,RH_L3,RH_L4,RH_L5,RH_L6_top
+0,22.0,23.5,25.5,27.5,29.5,31.5,72.3,70.4,68.5,65.6,62.7,58.8
+1,22.0,23.56,25.63,27.69,29.75,31.81,72.4,70.5,68.7,65.8,63.0,59.1
+2,22.1,23.6,25.7,27.8,29.9,32.0,72.5,70.6,68.8,66.0,63.2,59.3
+# Full 26-day hourly file (625 rows) available in local project artifacts as example_depth_temp_rh_log.csv
